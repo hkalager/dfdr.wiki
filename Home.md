@@ -1,0 +1,3 @@
+Welcome to the dfdr wiki!
+
+We investigate the performance of more than 21,000 technical trading rules on 12 categorical and country-specific markets over the 2004–2015 study period. For this purpose, we apply a discrete false discovery rate approach in more than 240,000 hypotheses and examine the profitability, persistence and robustness of technical analysis. In terms of our results, technical analysis has short-term value and its profitability is mainly driven by short-term momentum. Financial stress seems to have a strong negative effect in technical analysis profitability for US markets and a strong positive effect for emerging and other advanced markets.
